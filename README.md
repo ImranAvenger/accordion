@@ -1,2 +1,18 @@
-# accordion
-This project involves creating an accordion component with multiple headings or questions. Selecting one item expands its related content while collapsing any other open section, ensuring only one section is visible at a time. The task focuses on DOM manipulation, event handling, and maintaining a clean, organized user interface using JavaScript.
+# Accordion
+
+A simple accordion component that expands one item at a time. Selecting a header reveals its content while hiding any other open section. Built with plain HTML, CSS, and JavaScript.
+
+- Project spec: https://roadmap.sh/projects/accordion
+
+## Quick Start
+- Open `index.html` in a browser.
+- Click a header to toggle its content; only one section stays open.
+
+## Files
+- `index.html` — markup for the accordion structure.
+- `style.css` — styling plus animations for open/close states.
+- `script.js` — toggles the `active` class on click.
+
+## Notes
+- Adjust `max-height` in `style.css` if your content is taller.
+- No external dependencies required.
